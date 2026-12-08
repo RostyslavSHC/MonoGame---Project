@@ -151,6 +151,7 @@ namespace Editor.Editor
             for (int count = 0; count < levelCount; count++)
             {
                 Level l = new();
+                l.LoadContent(_game);
                 l.Deserialize(_stream, _game);
                 Levels.Add(l);
             }
